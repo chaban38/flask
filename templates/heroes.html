@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+
+{% block title %}Dota 2 - Герои{% endblock %}
+
+{% block content %}
+<h1 class="display-5 mb-4 dota-title">Герои Dota 2</h1>
+<p class="lead">В Dota 2 более 120 уникальных героев, каждый со своими способностями и ролью в команде. Ниже представлены некоторые из самых популярных.</p>
+
+<div class="row mb-4">
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <img src="/static/images/antimage.png" class="card-img-top" alt="Anti-Mage - герой с высокой мобильностью">
+            <div class="card-body">
+                <h5 class="card-title">Anti-Mage</h5>
+                <p class="card-text"><span class="badge bg-danger">Керри</span> <span class="badge bg-warning text-dark">Побег</span></p>
+                <p class="card-text">Anti-Mage — ловкий ближний боец, который специализируется на охоте на магов. Его способность <a href="{{ url_for('glossary') }}#mana-burn" class="dota-link">Mana Burn</a> сжигает ману врага, а Blink позволяет мгновенно перемещаться на короткие расстояния.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <img src="/static/images/invoker.png" class="card-img-top" alt="Invoker - маг с 10 способностями">
+            <div class="card-body">
+                <h5 class="card-title">Invoker</h5>
+                <p class="card-text"><span class="badge bg-primary">Мидер</span> <span class="badge bg-info">Сложный</span></p>
+                <p class="card-text">Invoker — один из самых сложных героев в Dota 2. Он имеет доступ к 10 различным заклинаниям, которые комбинируются из трех элементов: Quas, Wex и Exort.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <img src="/static/images/pudge.png" class="card-img-top" alt="Pudge - герой с хукующим умением">
+            <div class="card-body">
+                <h5 class="card-title">Pudge</h5>
+                <p class="card-text"><span class="badge bg-success">Роамер</span> <span class="badge bg-secondary">Инициатор</span></p>
+                <p class="card-text">Pudge — любимый герой многих игроков благодаря своей способности Meat Hook, которая позволяет ему зацеплять врагов. Его <a href="{{ url_for('glossary') }}#ultimate" class="dota-link">ульт</a> Dismember обездвиживает и наносит урон.</p>
+                <button class="btn btn-dota" id="pudgeTooltip" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Pudge чаще всего играют на позиции 4 (саппорт-роамер)">Совет по игре</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card h-100">
+            <img src="/static/images/crystal_maiden.png" class="card-img-top" alt="Crystal Maiden - саппорт герой">
+            <div class="card-body">
+                <h5 class="card-title">Crystal Maiden</h5>
+                <p class="card-text"><span class="badge bg-info">Саппорт</span> <span class="badge bg-primary">Контроль</span></p>
+                <p class="card-text">Crystal Maiden — идеальный герой для новых игроков. Её способность Arcane Aura обеспечивает всю команду манной, а Frostbite и Crystal Nova обеспечивают контроль над врагами.</p>
+                <a href="https://dota2.fandom.com/wiki/Crystal_Maiden" target="_blank" class="btn btn-dota">Полное описание</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-8">
+        <h3 class="mb-3">Роли героев</h3>
+        <p>В Dota 2 герои обычно делятся на следующие роли:</p>
+        <ul>
+            <li><strong>Керри (Carry)</strong> — герой, который становится сильнее к концу игры и наносит основной урон.</li>
+            <li><strong>Мидер (Mid)</strong> — герой, который занимает центральную линию и получает быстрый уровень и золото.</li>
+            <li><strong>Оффлейнер (Offlane)</strong> — герой, который занимает сложную линию и обычно является танком или инициатором.</li>
+            <li><strong>Саппорт (Support)</strong> — герой, который помогает команде, обеспечивая контроль, лечение и видение.</li>
+            <li><strong>Хардлайнер (Hard Support)</strong> — саппорт, который полностью посвящает себя помощи команде, покупая предметы поддержки.</li>
+        </ul>
+        <p>Узнайте больше терминов в <a href="{{ url_for('glossary') }}" class="dota-link">глоссарии</a>.</p>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dota-card">
+            <div class="card-body">
+                <h5 class="card-title">Полезные ссылки</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="https://www.dotabuff.com/heroes" target="_blank" class="dota-link">Статистика героев</a></li>
+                    <li class="mb-2"><a href="https://www.dota2.com/heroes" target="_blank" class="dota-link">Официальный список героев</a></li>
+                    <li class="mb-2"><a href="https://stratz.com/heroes" target="_blank" class="dota-link">Stratz: Аналитика героев</a></li>
+                    <li><a href="{{ url_for('glossary') }}" class="dota-link">Глоссарий терминов</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Инициализация тултипов
+document.addEventListener('DOMContentLoaded', function() {
+    const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+});
+</script>
+{% endblock %}
+
+{% block modals %}
+<!-- Модальное окно для Anti-Mage -->
+<div class="modal fade" id="amModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-dota text-light">
+                <h5 class="modal-title">Anti-Mage: Детали</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img src="/static/images/antimage.png" class="img-fluid mb-3" alt="Anti-Mage крупным планом">
+                <h6>Способности:</h6>
+                <ul>
+                    <li><strong>Mana Break</strong> — сжигает ману врага при каждой атаке</li>
+                    <li><strong>Blink</strong> — мгновенное перемещение на короткое расстояние</li>
+                    <li><strong>Counterspell</strong> — сопротивление магии</li>
+                    <li><strong>Mana Void (Ульт)</strong> — наносит урон в зависимости от сожженной маны</li>
+                </ul>
+                <p>Anti-Mage отлично подходит для игроков, которые любят быстро фармить и становиться сильным к поздней стадии игры.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dota" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно для Invoker -->
+<div class="modal fade" id="invokerModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-dota text-light">
+                <h5 class="modal-title">Invoker: Детали</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <img src="/static/images/invoker.png" class="img-fluid mb-3" alt="Invoker крупным планом">
+                <h6>Элементы и заклинания:</h6>
+                <p>Invoker комбинирует три элемента для создания заклинаний:</p>
+                <ul>
+                    <li><strong>Quas (Q)</strong> — дает здоровье и регенерацию</li>
+                    <li><strong>Wex (W)</strong> — дает скорость атаки и передвижения</li>
+                    <li><strong>Exort (E)</strong> — дает урон</li>
+                </ul>
+                <p>Сочетание этих элементов в разных комбинациях создает 10 различных заклинаний, что делает Invoker самым сложным героем для освоения.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-dota" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

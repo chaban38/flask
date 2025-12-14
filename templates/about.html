@@ -1,0 +1,179 @@
+{% extends "base.html" %}
+
+{% block title %}Dota 2 - Об авторе{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-4 mb-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <div class="mb-3">
+                    <div class="text-center mb-3">
+                        <img src="/static/images/author.jpg" class="img-fluid rounded roshan-image" alt="">
+                    </div>
+                </div>
+                <h3 class="card-title text-danger">Анастасия Шодноева</h3>
+                <p class="card-text"><strong>Студент 1 курса</strong><br>ИИТиАД, группа ИСТб-25-2</p>
+
+                <div class="mt-4">
+                    <h5 class="border-bottom pb-2">Контакты</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2 text-primary"></i>
+                            <span>shod_nast@mail.ru</span>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telegram me-2 text-info"></i>
+                            <span>@shod_nastya</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-body">
+                <h5 class="card-title text-danger">Мои любимые герои</h5>
+                <div class="row">
+                    <div class="col-4 mb-2">
+                        <img src="/static/images/ancient_apparition.png" class="img-fluid rounded" alt="Invoker">
+                        <small class="d-block text-center mt-1">Ancient Apparation</small>
+                    </div>
+                    <div class="col-4 mb-2">
+                        <img src="/static/images/windrunner.png"
+                            class="img-fluid rounded" alt="Earth Spirit">
+                        <small class="d-block text-center mt-1">Windrunner</small>
+                    </div>
+                    <div class="col-4 mb-2">
+                        <img src="/static/images/phoenix.png"
+                            class="img-fluid rounded" alt="Rubick">
+                        <small class="d-block text-center mt-1">Phoenix</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-8">
+        <div class="card mb-4">
+            <div class="card-body">
+                <h4 class="card-title text-danger border-bottom pb-3">О проекте</h4>
+                <p class="card-text">Этот сайт был создан в рамках курсовой работы по дисциплине "Веб-технологии". Цель
+                    проекта — создание статического многостраничного сайта на выбранную тему с использованием HTML, CSS
+                    и Bootstrap.</p>
+                <p class="card-text">Тема Dota 2 была выбрана потому, что это одна из самых популярных
+                    многопользовательских игр в мире с богатой историей и механиками. Сайт призван помочь новым игрокам
+                    разобраться в основах игры.</p>
+
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                            <div>
+                                <h6>Образовательная цель</h6>
+                                <p class="small">Помочь новичкам освоить основы Dota 2</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                            <div>
+                                <h6>Техническая реализация</h6>
+                                <p class="small">Демонстрация навыков веб-разработки</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                            <div>
+                                <h6>Структурированная информация</h6>
+                                <p class="small">Удобная навигация по разделам</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                            <div>
+                                <h6>Адаптивный дизайн</h6>
+                                <p class="small">Работа на всех устройствах</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-body">
+                <h4 class="card-title text-danger border-bottom pb-3">Технологии, использованные в проекте</h4>
+                <div class="row text-center">
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="p-3 bg-dark rounded">
+                            <i class="bi bi-filetype-py display-6 text-success"></i>
+                            <h6 class="mt-2">Flask</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="p-3 bg-dark rounded">
+                            <i class="bi bi-filetype-html display-6 text-warning"></i>
+                            <h6 class="mt-2">HTML5</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="p-3 bg-dark rounded">
+                            <i class="bi bi-filetype-css display-6 text-primary"></i>
+                            <h6 class="mt-2">CSS3</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6 mb-3">
+                        <div class="p-3 bg-dark rounded">
+                            <i class="bi bi-bootstrap display-6 text-purple"></i>
+                            <h6 class="mt-2">Bootstrap</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="alert alert-info mt-3">
+            <i class="bi bi-lightbulb me-2"></i>
+            <strong>Совет новичкам:</strong> Если вы хотите начать играть в Dota 2, рекомендую начать с простых героев,
+            таких как <a href="/heroes" class="alert-link">Crystal Maiden</a> или Sniper, и изучить основные термины в
+            <a href="/glossary" class="alert-link">глоссарии</a>.
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title text-danger border-bottom pb-3">Особенности реализации</h4>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                5 страниц: главная, герои, карта, глоссарий, об авторе
+            </li>
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                На каждой странице есть изображения с подписями и атрибутом alt
+            </li>
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                Перекрестные ссылки между страницами
+            </li>
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                Главная навигация с подсветкой активной страницы
+            </li>
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                Ссылки на внешние сайты (официальные ресурсы Dota 2)
+            </li>
+            <li class="list-group-item bg-transparent text-light">
+                <i class="bi bi-check text-success me-2"></i>
+                Реализованы виджеты Bootstrap: карусель, модальные окна, тултипы
+            </li>
+        </ul>
+    </div>
+</div>
+</div>
+</div>
+{% endblock %}

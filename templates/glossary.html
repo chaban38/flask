@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block title %}Dota 2 - Глоссарий{% endblock %}
+
+{% block content %}
+<h1 class="display-5 mb-4 text-danger">Глоссарий Dota 2</h1>
+<p class="lead mb-4">Основные термины и понятия игры для новичков и опытных игроков.</p>
+
+<div class="row">
+    <div class="col-lg-12">
+        <div class="card mb-4">
+            <img src="/static/images/ancient.jpg" 
+                 class="card-img-top" 
+                 alt="Древняя крепость в Dota 2">
+            <div class="card-body">
+                <h5 class="card-title">Древняя (Ancient)</h5>
+                <p class="card-text">Главное здание каждой команды. Уничтожение вражеской Древней приводит к победе в матче.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Основные термины игры</h5>
+                <dl>
+                    <dt>Древняя (Ancient)</dt>
+                    <dd>Главное здание каждой команды, цель игры</dd>
+                    
+                    <dt>Керри (Carry)</dt>
+                    <dd>Герой, который становится сильнее к концу игры и наносит основной урон</dd>
+                    
+                    <dt>Мидер (Mid)</dt>
+                    <dd>Герой, который занимает центральную линию и получает быстрый уровень</dd>
+                    
+                    <dt>Саппорт (Support)</dt>
+                    <dd>Герой, помогающий команде контролем, лечением и видением</dd>
+                    
+                    <dt>Крипы (Creeps)</dt>
+                    <dd>Нейтральные или принадлежащие команде существа</dd>
+                </dl>
+            </div>
+        </div>
+        
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Термины по героям</h5>
+                <dl>
+                    <dt>Ульт (Ultimate)</dt>
+                    <dd>Самая сильная способность героя</dd>
+                    
+                    <dt>Контроль (Crowd Control, CC)</dt>
+                    <dd>Способности, ограничивающие действия врагов</dd>
+                    
+                    <dt>Пассивная способность (Passive)</dt>
+                    <dd>Способность, действующая постоянно без активации</dd>
+                    
+                    <dt>Время восстановления (Cooldown)</dt>
+                    <dd>Период перед повторным использованием способности</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Тактические термины</h5>
+                <dl>
+                    <dt>Ганк (Gank)</dt>
+                    <dd>Внезапная атака на вражеского героя</dd>
+                    
+                    <dt>Пуш (Push)</dt>
+                    <dd>Атака на вражеские строения</dd>
+                    
+                    <dt>Дэф (Def)</dt>
+                    <dd>Защита собственных строений</dd>
+                    
+                    <dt>Фарм (Farm)</dt>
+                    <dd>Добыча золота убийством крипов</dd>
+                    
+                    <dt>Рошан (Roshan)</dt>
+                    <dd>Мощный нейтральный босс</dd>
+                </dl>
+            </div>
+        </div>
+        
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Механики игры</h5>
+                <dl>
+                    <dt>Блинк (Blink)</dt>
+                    <dd>Мгновенное перемещение героя</dd>
+                    
+                    <dt>Смоук (Smoke of Deceit)</dt>
+                    <dd>Предмет, делающий героев невидимыми для вардов</dd>
+                    
+                    <dt>Варды (Wards)</dt>
+                    <dd>Предметы, дающие зрение на карте</dd>
+                    
+                    <dt>Кд (Cooldown)</dt>
+                    <dd>Время восстановления способности</dd>
+                    
+                    <dt>Бафф (Buff)</dt>
+                    <dd>Положительный эффект на герое</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Полезные ресурсы</h5>
+        <p>Для более подробного изучения терминов Dota 2 рекомендуем:</p>
+        <ul>
+            <li><a href="https://dota2.fandom.com/wiki/Dota_2_Wiki" target="_blank" class="text-danger">Официальная вики Dota 2</a></li>
+            <li><a href="https://www.dota2.com/guide" target="_blank" class="text-danger">Официальное руководство Valve</a></li>
+            <li><a href="/map" class="text-danger">Страница карты на нашем сайте</a></li>
+            <li><a href="/heroes" class="text-danger">Страница героев на нашем сайте</a></li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

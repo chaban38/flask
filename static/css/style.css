@@ -1,0 +1,166 @@
+/* Основные стили для сайта Dota 2 */
+body {
+    background-color: #0f1721;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding-top: 20px;
+}
+
+/* Навигация */
+.bg-dota {
+    background-color: #1a1a2e !important;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #ccc !important;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ff4655 !important;
+}
+
+/* Карточки */
+.card {
+    background-color: #2d3748;
+    border: 1px solid #4a5568;
+    color: #e2e8f0;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-title {
+    color: #ffb300;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Карусель */
+.carousel {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.carousel-indicators button {
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50%;
+    margin: 0 5px;
+}
+
+/* Кнопки */
+.btn-danger {
+    background-color: #ff4655;
+    border-color: #ff4655;
+    transition: all 0.3s;
+}
+
+.btn-danger:hover {
+    background-color: #e53935;
+    border-color: #e53935;
+    transform: scale(1.05);
+}
+
+/* Заголовки */
+.display-5 {
+    color: #ff4655;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Списки */
+dl dt {
+    color: #ffb300;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dl dd {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    color: #e2e8f0;
+}
+
+/* Ссылки */
+a.text-danger {
+    color: #ff4655 !important;
+    text-decoration: none;
+}
+
+a.text-danger:hover {
+    text-decoration: underline;
+    color: #e53935 !important;
+}
+
+/* Футер */
+footer {
+    background-color: #1a1a2e;
+    margin-top: 50px;
+    padding: 30px 0;
+    border-top: 2px solid #ff4655;
+}
+
+/* Модальные окна */
+.modal-content {
+    background-color: #2d3748;
+    color: #ffffff;
+}
+
+.modal-header {
+    border-bottom: 1px solid #4a5568;
+}
+
+.modal-footer {
+    border-top: 1px solid #4a5568;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .carousel-item img {
+        height: 250px;
+    }
+    
+    .card-img-top {
+        height: 150px;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+}

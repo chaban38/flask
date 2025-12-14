@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+
+{% block title %}Dota 2 - Главная{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8">
+        <h1 class="display-5 mb-4 text-danger">Dota 2: Полное руководство</h1>
+        <p class="lead">Dota 2 — многопользовательская онлайн-баталия в жанре MOBA, разработанная Valve Corporation.</p>
+        
+        <!-- Карусель Bootstrap -->
+        <div id="dotaCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#dotaCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#dotaCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#dotaCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                    <img src="/static/images/antimage.png" 
+                         class="d-block w-100" 
+                         alt="Anti-Mage - один из самых популярных героев в Dota 2">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded">
+                        <h5>Anti-Mage</h5>
+                        <p>Один из самых популярных керри-героев в Dota 2</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/static/images/invoker.png" 
+                         class="d-block w-100" 
+                         alt="Invoker - маг с множеством способностей">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded">
+                        <h5>Invoker</h5>
+                        <p>Самый сложный герой с 10 активными способностями</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="/static/images/pudge.png" 
+                         class="d-block w-100" 
+                         alt="Pudge - популярный герой среди новых игроков">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded">
+                        <h5>Pudge</h5>
+                        <p>Популярный герой-гэнкер с хукующим умением</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#dotaCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Предыдущий</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#dotaCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Следующий</span>
+            </button>
+        </div>
+        
+        <div class="row mb-4">
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-people-fill"></i> Герои</h5>
+                        <p class="card-text">Более 120 уникальных героев с различными способностями.</p>
+                        <a href="/heroes" class="btn btn-danger">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-map"></i> Карта</h5>
+                        <p class="card-text">Изучите карту Dota 2, башни, руны и нейтральных существ.</p>
+                        <a href="/map" class="btn btn-danger">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="/static/images/juggernaut.png" 
+                         class="card-img-top" 
+                         alt="Juggernaut - герой с сильным ультом">
+                    <div class="card-body">
+                        <h5 class="card-title">Juggernaut</h5>
+                        <p class="card-text">Ловкий ближний боец, известный своим неуязвимым ультом.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="/static/images/crystal_maiden.png" 
+                         class="card-img-top" 
+                         alt="Crystal Maiden - саппорт герой">
+                    <div class="card-body">
+                        <h5 class="card-title">Crystal Maiden</h5>
+                        <p class="card-text">Маг поддержки, обеспечивающий команду манной и контролем.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100">
+                    <img src="/static/images/axe.png" 
+                         class="card-img-top" 
+                         alt="Axe - танк-герой">
+                    <div class="card-body">
+                        <h5 class="card-title">Axe</h5>
+                        <p class="card-text">Танк-инициатор, который может врываться в бой.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4">
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="card-title">Быстрые ссылки</h5>
+                <div class="list-group">
+                    <a href="https://www.dota2.com" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="bi bi-globe"></i> Официальный сайт
+                    </a>
+                    <a href="https://www.dotabuff.com" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="bi bi-bar-chart"></i> Статистика
+                    </a>
+                    <a href="https://www.twitch.tv/directory/game/Dota%202" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="bi bi-twitch"></i> Трансляции
+                    </a>
+                    <a href="https://www.youtube.com/c/dota2" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="bi bi-youtube"></i> YouTube канал
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Интересный факт</h5>
+                <p class="card-text">The International 2021 имел призовой фонд в $40 миллионов!</p>
+                <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#factsModal">
+                    Больше фактов
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="factsModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-dark text-light">
+                <h5 class="modal-title">Факты о Dota 2</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <ul>
+                    <li>В Dota 2 более 120 уникальных героев</li>
+                    <li>Игра полностью бесплатна</li>
+                    <li>Матчи длятся от 30 до 60 минут</li>
+                    <li>The International - самый крупный киберспортивный турнир</li>
+                    <li>Игра была выпущена в 2013 году</li>
+                    <li>Среднее количество одновременных игроков - 400,000+</li>
+                </ul>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
